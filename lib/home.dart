@@ -9,23 +9,18 @@ class Home extends StatefulWidget {
 }
 
 class _HomeState extends State<Home> {
-
   @override
   Widget build(BuildContext context) {
-     double screenWidth = MediaQuery.of(context).size.width;
-     if (MediaQuery.of(context).orientation == Orientation.landscape) {
-       screenWidth = screenWidth * 0.8;
-     }
+    double itemWidth = MediaQuery.of(context).size.width * 0.6;
+    if (MediaQuery.of(context).orientation == Orientation.landscape) {
+      itemWidth = MediaQuery.of(context).size.width * 0.3;
+    }
 
     return Scaffold(
-        appBar: AppBar(
-          // displays the total price
-          title: const Text('Menu'),
-          centerTitle: true,
-        ),
-        // check if we need to display selected items or menu
-        // it depends on the _showSelected field
-        body: ShowItems(width: screenWidth)
+      appBar: AppBar(
+        title: const Text('Menu')
+      ),
+      body: ShowItems(itemWidth: itemWidth)
     );
   }
 }
