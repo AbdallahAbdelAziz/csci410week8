@@ -36,7 +36,10 @@ class _HomeState extends State<Home> {
           IconButton(onPressed: () => setState(() {
             resetItems();
             total = 0;
-          }), icon: Icon(Icons.restore))
+          }), icon: Icon(Icons.restore)),
+          IconButton(onPressed: () => setState(() {
+            insertItem();
+          }), icon: Icon(Icons.add))
         ],
       ),
       body: ShowItems(addItem: addItem, itemWidth: itemWidth)

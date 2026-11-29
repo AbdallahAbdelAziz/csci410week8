@@ -20,6 +20,12 @@ void resetItems() {
   _items.forEach((item) => item.selected = false);
 }
 
+void insertItem() {
+  _items.add(
+    Item('Salad (New)', 7, 'https://images.unsplash.com/photo-1607532941433-304659e8198a?q=80&w=1078&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D'),
+  );
+}
+
 class ShowItems extends StatelessWidget {
   final double itemWidth;
   final Function(Item, bool) addItem;
